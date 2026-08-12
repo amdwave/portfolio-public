@@ -1,2 +1,6 @@
-﻿artifacts/
-
+# Reserved-name fences (storage-strategy §4.1) — all three in every repo,
+# including names not yet used. An unused fence costs nothing and catches the
+# folder the day it is created, before git-autocommit.ps1 pushes it.
+artifacts/
+media/
+studio/
